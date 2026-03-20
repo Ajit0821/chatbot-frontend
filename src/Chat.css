@@ -1,0 +1,98 @@
+/* Floating button */
+.chatToggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #7c3aed;
+  color: white;
+  padding: 14px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Chat widget */
+.chatWidget {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 320px;
+  height: 500px;
+  background: white;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+/* Header */
+.chatHeader {
+  background: linear-gradient(135deg, #8b5cf6, #a855f7);
+  color: white;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chatHeader button {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* Body */
+.chatBody {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  background: #f9fafb;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Messages */
+.msg {
+  max-width: 70%;
+  padding: 10px;
+  margin: 6px 0;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+/* Bot */
+.msg.bot {
+  background: #e5e7eb;
+  align-self: flex-start;
+}
+
+/* User */
+.msg.user {
+  background: #8b5cf6;
+  color: white;
+  align-self: flex-end;
+}
+
+/* Input */
+.chatInput {
+  display: flex;
+  border-top: 1px solid #ddd;
+}
+
+.chatInput input {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  outline: none;
+}
+
+.chatInput button {
+  background: #8b5cf6;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
